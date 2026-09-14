@@ -8,6 +8,7 @@
 ## Contributions
 
 - [Pulumi](https://github.com/pulumi/pulumi/pull/24383) / Checkpoint durability during compression transitions
+- [Azure Bicep](https://github.com/Azure/bicep/pull/20305) / Test command compilation error propagation
 - [Pester](https://github.com/pester/Pester/pull/3020) / Internal runner failure and exit-code handling
 - [Azure SDK for Rust](https://github.com/Azure/azure-sdk-for-rust/pull/4548) / Test proxy sanitizer configuration and serialization fix
 - [Azure kubelogin](https://github.com/Azure/kubelogin/pull/760) / Authentication cache cleanup failure handling
