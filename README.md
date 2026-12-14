@@ -3,6 +3,7 @@
 ## Projects
 - [ghoney](https://github.com/pathei-kosmos/ghoney) / A minimalist HTTP canary honeypot written in Go
 - [Ansinetes](https://github.com/pathei-kosmos/ansinetes) / Automated nginx deployment on Azure with Terraform and Ansible
+- [pipeglass](https://github.com/pathei-kosmos/pipeglass) / Live throughput and backpressure for Unix pipelines
 - [Kryfos](https://github.com/pathei-kosmos/kryfos) / Secure chat made with Node.js, MongoDB, EJS and WebSocket 
 
 ## Contributions
